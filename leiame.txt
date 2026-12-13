@@ -1,0 +1,7 @@
+Ambiente Computacional: Máquina que suporte o compilador de C, gcc — sendo a versão utilizada na escrita do programa a 12.1.0.
+Ademais, é válido ressaltar a necessidade da máquina possuir, em associação com o compilador, três bibliotecas de C — "stdio.h", 
+"stdlib.h" e "math.h".
+
+Instruções: Durante a execução, o programa funciona por meio da leitura contínua de inputs do teclado — caso seja um inteiro
+não negativo, dentro do limite numérico de int em C, é retornado a respectiva coodernada, no formato (x, y), e, caso contrário, 
+o programa fecha sem gerar algum output.
